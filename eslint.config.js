@@ -30,6 +30,7 @@ export default defineConfig([
       'no-undef': 'warn',
       'simple-import-sort/imports': 'warn',
       'simple-import-sort/exports': 'warn',
+      'react-refresh/only-export-components': 'off',
     },
   },
 ]);
